@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Image aléatoire</title>
+  <style>
+    body {
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #000;
+    }
+    img {
+      max-width: 100%;
+      max-height: 100%;
+    }
+  </style>
+</head>
+<body>
+  <img id="img">
+  <script>
+    const images = [
+      "1.png",
+      "2.png",
+      "3.png"
+      "4.png"
+      "5.png"
+      "6.png"
+      "7.png"
+      "8.png"
+      "9.png"
+      "10.png"
+      "11.png"
+      "12.png"
+      "13.png"
+      "14.png"
+      "15.png"
+      "16.png"
+      "17.png"
+      "18.png"
+      "19.png"
+      "20.png"
+    ];
+
+    const randomImage = images[Math.floor(Math.random() * images.length)];
+    document.getElementById("img").src = randomImage;
+  </script>
+</body>
+</html>
